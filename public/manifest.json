@@ -1,0 +1,21 @@
+{
+    "manifest_version": 3,
+    "name": "Color Picker Extension",
+    "description": "A simple color picker Chrome extension.",
+    "version": "1.0",
+    "action": {
+      "default_popup": "index.html",
+      "default_icon": {
+        "16": "assets/AddIcon.png",
+        "48": "assets/MinusIcon.png",
+        "128": "assets/MoreIcon.png"
+      }
+    },
+    "permissions": [
+      "storage"
+    ],
+    "background": {
+      "service_worker": "background.js"
+    }
+  }
+  

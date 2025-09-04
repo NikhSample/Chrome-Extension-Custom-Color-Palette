@@ -1,0 +1,43 @@
+body{
+  font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+ }
+ h1{
+  font-size: medium;
+ }
+ .color-picker-container{
+  display: flex;
+  flex-direction: row;
+ }
+ .all{
+  background-color: lightgrey;
+ 
+ 
+ }
+ .color-display{
+  height: 4vmin;
+  width:4vmin;
+  border-radius: 0.25em;
+  background-color: white;
+  border: solid ;
+ 
+ 
+ }
+ .Icon{
+  height: 3.5vmin;
+  width:3.5vmin;
+  padding: 0.5vmin;
+  cursor: pointer;
+ }
+ .input-box{
+  height: 4vmin;
+  width:4vmin;
+ }
+ .save-btn{
+  height: 3vmin;
+  width: 5vmin;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  font-family: 'Times New Roman', Times, serif;
+ }
+ 
